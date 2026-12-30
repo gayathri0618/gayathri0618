@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="./wide_futuristic_automotive_tech_banner_a_sleek_d.png" width="100%" alt="Gayathri Automotive AI Banner">
+</p>
+
 # Hi, I'm Gayathri M 👋
 
 ### AI/ML Enthusiast | Python | Computer Vision
