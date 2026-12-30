@@ -20,7 +20,7 @@ Python-based AI sales assistant for lead analysis and sales workflow support, wi
 ### 🎯 Areas of Interest
 - Applied AI & Machine Learning
 - Computer Vision
-- Automotive Technology
+- Automotive 
 - FinTech
 
 ### 📫 Connect With Me
