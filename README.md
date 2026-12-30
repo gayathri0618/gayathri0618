@@ -4,7 +4,7 @@
 
 I'm passionate about building intelligent solutions using AI and Machine Learning, with interests in Automotive Technology and FinTech.
 
-### 💻 Technical Skills
+### 💻 Technical Stack
 - **Programming:** Python, C
 - **AI & Computer Vision:** YOLO, OpenCV, OCR
 - **Tools:** Git, GitHub
