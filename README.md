@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./Banner.png" width="100%" alt=<"Banner">
+  <img src="./Banner.png" width="100%" alt="Automotive AI Banner">
 </p>
 
 # Hi, I'm Gayathri M 👋
